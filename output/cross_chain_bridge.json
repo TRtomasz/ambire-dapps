@@ -9,15 +9,6 @@
     "description": "Stargate V2 offers reduced bridging costs, expands chain connectivity, and improves capital efficiency using transaction batching, Hydra, and an AI-driven Planning Module (AIPM)."
   },
   {
-    "url": "https://hyperlane.xyz",
-    "name": "Hyperlane",
-    "category": [
-      "Cross Chain Bridge"
-    ],
-    "icon": "https://icons.llamao.fi/icons/protocols/hyperlane",
-    "description": "Open interoperability across 150+ chains | Bridge + issue tokens + build interchain apps."
-  },
-  {
     "url": "https://circle.com",
     "name": "Circle Gateway",
     "category": [
@@ -28,12 +19,12 @@
     "description": "Circle Gateway enables a unified USDC balance, unlocking on-demand liquidity and redefining crosschain UX"
   },
   {
-    "url": "https://across.to",
-    "name": "Across",
+    "url": "https://hyperlane.xyz",
+    "name": "Hyperlane",
     "category": [
       "Cross Chain Bridge"
     ],
-    "icon": "https://icons.llamao.fi/icons/protocols/across",
-    "description": "Across protocol is a novel bridging method that combines an optimistic oracle, bonded relayers and single-sided liquidity pools to provide decentralized instant transactions from rollup chains to Ethereum mainnet."
+    "icon": "https://icons.llamao.fi/icons/protocols/hyperlane",
+    "description": "Open interoperability across 150+ chains | Bridge + issue tokens + build interchain apps."
   }
 ]
