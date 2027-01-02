@@ -9,6 +9,16 @@
     "description": "Eigen Labs is an AI research lab building tools for human and agent coordination that preserve and maximize individual agency in the PostAGI era"
   },
   {
+    "url": "https://valantis.xyz",
+    "name": "stHYPE",
+    "category": [
+      "Liquid Staking",
+      "Restaking"
+    ],
+    "icon": "https://icons.llamao.fi/icons/protocols/sthype",
+    "description": "The Hyperliquid liquid staking platform."
+  },
+  {
     "url": "https://b14g.xyz",
     "name": "b14g",
     "category": [
